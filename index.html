@@ -1,39 +1,99 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+    <title>Frontend Mentor | Intro section with dropdown navigation</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="nav">
+      <a href="/" class="brand">
+        <img src="./images/logo.svg" alt="Logo" />
+      </a>
 
-  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
-  
-  <title>Frontend Mentor | Intro section with dropdown navigation</title>
+      <ul class="nav-ul">
+        <!-- Features Dropdown -->
+        <li class="dropdown">
+          <a href="#" class="dropbtn">
+            Features <img src="./images/icon-arrow-down.svg" alt="Arrow" />
+          </a>
+          <div class="dropdown-content">
+            <a href="#"><img src="./images/icon-todo.svg" /> Todo List</a>
+            <a href="#"><img src="./images/icon-calendar.svg" /> Calendar</a>
+            <a href="#"><img src="./images/icon-reminders.svg" /> Reminders</a>
+            <a href="#"><img src="./images/icon-planning.svg" /> Planning</a>
+          </div>
+        </li>
 
-  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
-  <style>
-    .attribution { font-size: 11px; text-align: center; }
-    .attribution a { color: hsl(228, 45%, 44%); }
-  </style>
-</head>
-<body>
+        <!-- Company Dropdown -->
+        <li class="dropdown">
+          <a href="#" class="dropbtn">
+            Company <img src="./images/icon-arrow-down.svg" alt="Arrow" />
+          </a>
+          <div class="dropdown-content">
+            <a href="#">History</a>
+            <a href="#">Our Team</a>
+            <a href="#">Blog</a>
+          </div>
+        </li>
 
-  Features
-  Company
-  Careers
-  About
+        <!-- Normal Links -->
+        <li><a href="#">Careers</a></li>
+        <li><a href="#">About</a></li>
+      </ul>
 
-  Login
-  Register
+      <div class="nav-btns">
+        <button>Login</button>
+        <button>Register</button>
+      </div>
 
-  Make remote work
+      <!-- Hamburger for mobile -->
+      <a href="#" class="ham">
+        <img src="./images/icon-menu.svg" alt="Menu" />
+      </a>
+    </nav>
 
-  Get your team in sync, no matter your location. Streamline processes, 
-  create team rituals, and watch productivity soar.
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-text">
+        <h1>Make <br />remote work</h1>
+        <p>
+          Get your team in sync, no matter your location. Streamline processes,
+          create team rituals, and watch productivity soar.
+        </p>
+        <button class="learn-more">Learn more</button>
+      </div>
 
-  Learn more
-  
-  <div class="attribution">
-    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
-    Coded by <a href="#">Your Name Here</a>.
-  </div>
-</body>
+      <div class="img-container">
+        <img src="./images/image-hero-desktop.png" alt="Hero Image" />
+      </div>
+    </section>
+
+    <!-- Clients Logo -->
+    <div class="logo-section">
+      <img src="./images/client-databiz.svg" alt="Databiz" />
+      <img src="./images/client-audiophile.svg" alt="Audiophile" />
+      <img src="./images/client-meet.svg" alt="Meet" />
+      <img src="./images/client-maker.svg" alt="Maker" />
+    </div>
+
+    <!-- Footer -->
+    <div class="attribution">
+      Challenge by
+      <a href="https://www.frontendmentor.io?ref=challenge" target="_blank"
+        >Frontend Mentor</a
+      >. Coded by
+      <a href="https://github.com/md-shoriful-alam-robin"
+        >MD Shoriful Alam Robin</a
+      >.
+    </div>
+  </body>
 </html>
